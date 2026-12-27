@@ -25,7 +25,7 @@ I'm Anamea P. Bawic, a Billing Specialist and Accounts Receivable professional w
 
 Microsoft Excel, Google Sheets, Oracle, Microsoft Word, and Google Drive.
 
-## Portfolio Project
+## Portfolio Projects
 
 ### Invoice Management Tracker
 
@@ -33,11 +33,25 @@ Microsoft Excel, Google Sheets, Oracle, Microsoft Word, and Google Drive.
 
 This workbook demonstrates an invoice tracking workflow for billing operations. Use it to review invoice records and monitor billing progress.
 
-### Future Project Ideas
+### Payment Posting Tracker
 
-- Payment Posting Tracker
-- Account Reconciliation Report
-- Accounts Receivable Aging Report
+[Open the Excel tracker](./Payment_Posting_Tracker.xlsx)
+
+Tracks received, applied, and unapplied payments using formulas and an overview sheet.
+
+### Account Reconciliation Report
+
+[Open the Excel report](./Account_Reconciliation_Report.xlsx)
+
+Compares ledger and statement balances and identifies differences for review.
+
+### Accounts Receivable Aging Report
+
+[Open the Excel report](./AR_Aging_Report.xlsx)
+
+Calculates days overdue and groups open balances into aging buckets using an adjustable as-of date.
+
+All three added workbooks use fictional demonstration data.
 
 ## Education
 
